@@ -6,4 +6,4 @@
 ## Aliases
 `//fill`
 ## Description
-Fills a selection with the specified blocks in the [`<block>`](https://github.com/thebigsmileXD/MagicWE2/wiki/Command-argument:--block-) argument. If multiple blocks are given, the blocks will be randomised.
+Fills a selection with the specified blocks in the [`<blocks>`](https://github.com/thebigsmileXD/MagicWE2/wiki/Command-argument:--blocks-) argument. If multiple blocks are given, the blocks will be randomised.
